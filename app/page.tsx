@@ -204,7 +204,7 @@ export default function Home() {
           </div>
 
           <aside className="hero-profile" aria-label="Profile summary">
-            <img src="/saad-aiddi.jpeg" alt="Saad Aiddi" width="460" height="460" />
+            <img src="/saad-aiddi.png" alt="Saad Aiddi" width="460" height="460" />
             <div className="profile-meta">
               <p>Current position</p>
               <strong>Doctoral Student</strong>
