@@ -156,6 +156,7 @@ export default function Home() {
         </a>
         <nav aria-label="Primary navigation">
           <a href="#research">Research</a>
+          <a href="#papers">Papers</a>
           <a href="#experience">Experience</a>
           <a href="#education">Education</a>
         </nav>
@@ -226,6 +227,25 @@ export default function Home() {
                 <p>{area.text}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section className="section papers" id="papers" aria-labelledby="papers-title">
+          <h2 id="papers-title">Papers</h2>
+          <div>
+            <article>
+              <p className="kicker">IEEE Access · 2026</p>
+              <h3>
+                <a href="https://doi.org/10.1109/ACCESS.2026.3754528">
+                  GSBP-CP: A Real-Hardware Cross-Layer Dataset and Benchmark for
+                  Intrusion Detection in Grid-Connected Photovoltaic Systems
+                </a>
+              </h3>
+              <p>Saad Aiddi, Sidi Ahmadou Sana, Ibtihal Ait Abdelmoula, Mohammed Jouhari, and Anas Motii</p>
+            </article>
+            <a className="button secondary" href="https://scholar.google.com/citations?user=6LRR2M4AAAAJ&amp;hl=en&amp;oi=ao">
+              View Google Scholar profile
+            </a>
           </div>
         </section>
 

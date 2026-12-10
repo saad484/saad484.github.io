@@ -60,7 +60,7 @@ test("GitHub Pages output is complete and static", async () => {
 
   portfolioChecks(html);
   assert.match(html, /<style>/);
-  assert.match(html, /src="\/public\/saad-aiddi\.jpeg"/);
+  assert.match(html, /src="\/public\/saad-aiddi\.png"/);
   assert.match(html, /src="\/public\/logos\/um6p-computing\.jpg"/);
   assert.match(html, /src="\/public\/logos\/green-energy-park\.jpg"/);
   assert.match(html, /src="\/public\/logos\/ebtikarweb\.jpg"/);
