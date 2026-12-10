@@ -13,7 +13,7 @@ const portfolioChecks = (html) => {
   assert.match(html, /UM6P College of Computing logo/);
   assert.match(html, /Green Energy Park logo/);
   assert.match(html, /EBTIKARWEB logo/);
-  assert.match(html, /Holberton School logo/);
+  assert.doesNotMatch(html, /holberton/i);
   assert.match(html, /Lecourt Consulting logo/);
   assert.match(html, /Visit AREF · Regional Academy of Education and Training website/);
   assert.match(html, /href="https:\/\/cc\.um6p\.ma\/"/);
@@ -22,8 +22,9 @@ const portfolioChecks = (html) => {
   assert.match(html, /href="https:\/\/ebtikarweb\.com\/"/);
   assert.match(html, /href="https:\/\/creation-entreprise\.ma\/"/);
   assert.match(html, /href="https:\/\/e-polytechnique\.ma\/"/);
-  assert.match(html, /href="https:\/\/hunter4hunter\.tech\/"/);
-  assert.match(html, />Blog <span aria-hidden="true">↗<\/span>/);
+  const header = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/)?.[0] ?? "";
+  assert.match(header, /href="https:\/\/scholar\.google\.com\/citations\?user=6LRR2M4AAAAJ[^"]*"[^>]*>Google Scholar/);
+  assert.doesNotMatch(header, /hunter4hunter|\bBlog\b/i);
   assert.doesNotMatch(html, /TryHackMe|followers|connections/i);
 };
 
@@ -65,7 +66,6 @@ test("GitHub Pages output is complete and static", async () => {
   assert.match(html, /src="\/public\/logos\/green-energy-park\.jpg"/);
   assert.match(html, /src="\/public\/logos\/ebtikarweb\.jpg"/);
   assert.match(html, /src="\/public\/logos\/um6p\.jpg"/);
-  assert.match(html, /src="\/public\/logos\/holberton\.jpg"/);
   assert.match(html, /src="\/public\/logos\/polytechnique-agadir\.jpg"/);
   assert.match(html, /src="\/public\/logos\/aref\.png"/);
   assert.match(html, /src="\/public\/logos\/lecourt\.png"/);

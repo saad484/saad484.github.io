@@ -73,6 +73,8 @@ const experience = [
   },
 ];
 
+const scholarProfile = "https://scholar.google.com/citations?user=6LRR2M4AAAAJ&hl=en&oi=ao";
+
 const education = [
   {
     period: "Oct 2025 — Present",
@@ -82,15 +84,6 @@ const education = [
     logo: "/logos/um6p.jpg",
     logoAlt: "University Mohammed VI Polytechnic logo",
     url: "https://www.um6p.ma/en/",
-  },
-  {
-    period: "Jul 2023 — Jul 2024",
-    school: "Holberton School",
-    degree: "Associate's degree · Computer Software Engineering",
-    note: "Systems foundations, backend engineering, and collaborative software delivery",
-    logo: "/logos/holberton.jpg",
-    logoAlt: "Holberton School logo",
-    url: "https://www.holbertonschool.com/",
   },
   {
     period: "Oct 2020 — Oct 2025",
@@ -162,15 +155,13 @@ export default function Home() {
         </nav>
         <div className="header-actions">
           <a
-            className="header-blog"
-            href="https://hunter4hunter.tech/"
+            href={scholarProfile}
             target="_blank"
             rel="noreferrer"
           >
-            Blog <Arrow />
+            Google Scholar <Arrow />
           </a>
           <a
-            className="header-contact"
             href="https://www.linkedin.com/in/saad-aiddi/"
             target="_blank"
             rel="noreferrer"
@@ -243,7 +234,7 @@ export default function Home() {
               </h3>
               <p>Saad Aiddi, Sidi Ahmadou Sana, Ibtihal Ait Abdelmoula, Mohammed Jouhari, and Anas Motii</p>
             </article>
-            <a className="button secondary" href="https://scholar.google.com/citations?user=6LRR2M4AAAAJ&amp;hl=en&amp;oi=ao">
+            <a className="button secondary" href={scholarProfile}>
               View Google Scholar profile
             </a>
           </div>
